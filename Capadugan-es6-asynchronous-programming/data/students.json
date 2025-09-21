@@ -1,0 +1,28 @@
+{
+  "students": [
+    { "id": 1, "name": "Althea Malaluan", "age": 20, "course": "Artificial Intelligence" },
+    { "id": 2, "name": "Sophie", "age": 21, "course": "Web Development" },
+    { "id": 3, "name": "Ethan", "age": 20, "course": "Mobile Computing" },
+    { "id": 4, "name": "Olivia", "age": 22, "course": "Cloud Engineering" },
+    { "id": 5, "name": "Mason", "age": 23, "course": "Blockchain Technology" }
+  ],
+  "courses": [
+    { "title": "Artificial Intelligence", "description": "Design and implementation of intelligent systems and algorithms." },
+    { "title": "Web Development", "description": "Building and maintaining websites and web applications." },
+    { "title": "Mobile Computing", "description": "Development of applications for mobile devices and platforms." },
+    { "title": "Cloud Engineering", "description": "Deployment and management of scalable cloud infrastructure." },
+    { "title": "Blockchain Technology", "description": "Principles and applications of decentralized ledger systems." }
+  ],
+  "instructors": [
+    { "id": 1, "name": "Emily Carter", "subject": "AI and Machine Learning" },
+    { "id": 2, "name": "Michael Lee", "subject": "Full Stack Web Development" },
+    { "id": 3, "name": "Grace Kim", "subject": "Cloud Computing & Security" }
+  ],
+  "courseInstructors": {
+    "Artificial Intelligence": "Emily Carter",
+    "Web Development": "Michael Lee",
+    "Mobile Computing": "Michael Lee",
+    "Cloud Engineering": "Grace Kim",
+    "Blockchain Technology": "Grace Kim"
+  }
+}
